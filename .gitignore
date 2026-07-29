@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+*.log
+agent_claude_code_log.txt
+data.db
